@@ -92,14 +92,6 @@ h2 {
   letter-spacing: -0.025em;
 }
 
-.intro {
-  max-width: 620px;
-  margin: 20px 0 0;
-  color: var(--muted);
-  font-size: 1.05rem;
-  line-height: 1.7;
-}
-
 .generator-card,
 .results-card {
   border: 1px solid var(--border);
@@ -305,20 +297,6 @@ code {
   margin: 14px 0 0;
   color: var(--success);
   font-size: 0.88rem;
-}
-
-.security-note {
-  margin-top: 20px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  color: var(--muted);
-  padding: 18px 20px;
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-.security-note strong {
-  color: var(--text);
 }
 
 footer {
